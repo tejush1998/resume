@@ -1,0 +1,169 @@
+%-------------------------
+% Resume in Latex
+% Author : Sourabh Bajaj
+% Website: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\Large Tejush Singh Randhaawaa} & Email : \href{mailto:tejush1998@gmail.com}{tejush1998@gmail.com}\\
+  \href{https://github.com/tejush1998}{GitHub: github.com/tejush1998} & LinkedIn : \href{https://www.linkedin.com/in/tejush-singh/}{linkedin.com/in/tejush-singh} \\
+\end{tabular*}
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Vellore Institute of Technology}{Chennai, India}
+      {Bachelor of Technology in Computer Science}{July 2016 -- July 2021}
+  \resumeSubHeadingListEnd
+
+\vspace{0.04cm} % adjust as needed
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+\resumeSubheading
+  {\href{https://aegiscovenant.com/}{AegisCovenant}}
+  {Gurgaon, India}
+  {SDE II}
+  {Jan 2023 -- Present}
+ \begin{itemize}[itemsep=4pt]
+      \resumeItem{Backend \& Migration}
+        {Engineered 10+ Node.js microservices for a new enterprise system and spearheaded the full-scale customer migration to the new backend.}
+      \resumeItem{Cloud Infrastructure \& Reliability}
+        {Migrated infrastructure to modular Terraform and managed 15+ AWS services (EC2 with Nginx, PM2, swap memory); cut monthly spend by hundreds of dollars through CloudWatch, EC2, and Lambda optimization; restored services during outages via RDS read replicas and Nginx tuning.}
+      \resumeItem{AI Engineering}
+        {Built an AI agent that turns insurer payout proofs (Excel, screenshots) into pricing-engine configs via sandboxed Python. Pruned its context to prevent overfitting. 90\%+ row match on most test tickets.}
+      \resumeItem{Full Stack Mobile App}
+        {Developed and architected a high-frequency location-tracking app for sales teams using AWS (EC2, RDS, S3) and React Native.}
+      \resumeItem{Data \& Performance}
+        {Optimized database performance via query rewriting and indexing; built a high-throughput OLAP pipeline between RDS and BigQuery.}
+      \resumeItem{DevOps \& Security}
+        {Automated CI/CD pipelines with AWS Lambda versioning and OpenAPI specs via API Gateway; implemented secure authentication with Amazon Cognito and DynamoDB.}
+    \resumeItemListEnd
+\vspace{0.1cm} % adjust as needed
+
+    \resumeSubheading
+      {FunctionUp}{India}
+      {Backend Developer Trainee}{July 2022 -- Jan 2023}
+    \begin{itemize}[itemsep=4pt]
+
+        \resumeItem{Backend Architecture}
+          {Trained in backend development with Node.js, Express and MongoDB.}
+        \resumeItem{Competitive Programming}
+          {Solved algorithm problems on LeetCode, Codezinger and GeeksForGeeks.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\vspace{0.025cm} % adjust as needed
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubItem{\href{https://github.com/tejush1998/x-noise-filter}{x-noise-filter}}
+      {5.7 MB 4-bit quantized tweet noise filter compiled to a 53 KB C binary (13--14 MB peak RAM, 0 MB idle, no ONNX runtime). \textit{(C, Quantization)}}
+    \resumeSubItem{\href{https://github.com/tejush1998/x-zen}{X Zen}}
+      {Locally hosted X front-end (Nitter fork) with an ad-free For You timeline sorted into topics by an LLM and stored in SQLite. Supports like/follow and translation via any OpenAI-compatible LLM. \textit{(Nim, Python, SQLite)}}
+
+  \resumeSubHeadingListEnd
+
+\vspace{0.025cm} % adjust as needed
+
+
+%-----------OPEN SOURCE CONTRIBUTIONS-----------------
+\section{Open Source Contributions}
+  \resumeSubHeadingListStart
+    \resumeSubItem{\href{https://github.com/chromium/chromium/commit/1193ebf2bd7d74cd501c601f4a6ff8e277aaf787}{Chromium (\texttt{chromium/src})}}
+      {Fixed a \texttt{chrome://history} bug where automatic 90-day visit expiry forced full reloads and reset scroll position, resolving 4 duplicate reports dating back to Chrome 69 (\href{https://issues.chromium.org/issues/591206578}{\#591206578}). \textit{(C++, GoogleTest)}}
+    \vspace{0.1cm}
+    \resumeSubItem{Chatwoot, PDFCraft, Sharkord \& Server Survival}
+      {Fixed Redis auto-reconnect after restarts in \href{https://github.com/chatwoot/chatwoot/pull/14704}{Chatwoot \#14704} (41k+ stars), added mouse-wheel tab scrolling and drag-and-drop tabs in \href{https://github.com/PDFCraftTool/pdfcraft/pull/299}{PDFCraft \#298/\#299} (10k+ stars), added \# channel mentions with permission checks in \href{https://github.com/Sharkord/sharkord/pull/759}{Sharkord \#759} (1.6k+ stars), and fixed campaign restarts and UX in \href{https://github.com/pshenok/server-survival/pull/187}{Server Survival \#185/\#187/\#189} (6.5k+ stars). \textit{(Ruby on Rails, TypeScript, React)}}
+    \vspace{0.1cm}
+
+  \resumeSubHeadingListEnd
+
+\vspace{0.025cm} % adjust as needed
+
+
+%--------ACHIEVEMENTS \& SKILLS------------
+\section{Achievements \& Skills}
+\begin{itemize}[leftmargin=*,itemsep=-2pt]
+    \item \textbf{Languages}: JavaScript, TypeScript, Go, C, Python, Bash, SQL
+    \item \textbf{Technologies}: AWS, Terraform, Node.js, React Native, BigQuery, MySQL
+    \item \textbf{Achievements}: IELTS 8.0 Band
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
